@@ -1,0 +1,53 @@
+# Операционные системы
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Временные файлы
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
+*~
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Системные файлы Windows
+desktop.ini
+$RECYCLE.BIN/
+
+# Файлы архивов (если не нужны)
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Личные заметки и черновики
+notes.txt
+draft.md
+personal/
+
+# Большие файлы данных (если есть)
+*.iso
+*.vmdk
+*.vdi
+
+# Конфиденциальная информация
+passwords.txt
+secrets.txt
+config.local
+
+# Кэш и временные данные
+cache/
+temp/
+.cache/
